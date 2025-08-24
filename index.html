@@ -1,63 +1,188 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thank You - Mable & Jack</title>
-  <link rel="stylesheet" href="style.css">
-  <style>
-    body {
-      font-family: 'Georgia', serif;
-      text-align: center;
-      background: url('images/photo3.jpg') no-repeat center center/cover;
-      color: white;
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background-attachment: fixed;
-    }
-    .overlay {
-      background-color: rgba(0,0,0,0.6);
-      padding: 40px;
-      border-radius: 12px;
-      max-width: 600px;
-      margin: auto;
-    }
-    h1 {
-      font-size: 2.5rem;
-      margin-bottom: 20px;
-      color: gold;
-    }
-    p {
-      font-size: 1.2rem;
-      line-height: 1.6;
-    }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 10px 20px;
-      background: gold;
-      color: black;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
-      transition: background 0.3s;
-    }
-    a:hover {
-      background: white;
-    }
-  </style>
-</head>
-<body>
-  <div class="overlay">
-    <h1>Thank You</h1>
-    <p>
-      We are truly grateful for your love, blessings, and presence on our special day.  
-      Your support made our wedding even more meaningful and unforgettable.
-    </p>
-    <p>With love,<br>Mable & Jack</p>
-    <a href="index.html">Back to Wedding Page</a>
-  </div>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thank You – Ian & Sathsara</title>
+    <meta name="description" content="A heartfelt wedding wish for Ian ayya & Sathsara akka from Praveen IP." />
+
+    <!-- Open Graph for sharing -->
+    <meta property="og:title" content="Thank You – Ian & Sathsara" />
+    <meta property="og:description" content="Wishing you both great clarity, health, and happiness on your journey together." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://og-playground.vercel.app/api/og?title=Ian%20%26%20Sathsara%20%E2%9D%A4%EF%B8%8F&subtitle=With%20warm%20wishes%2C%20Praveen%20IP" />
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💌</text></svg>"> 
+
+    <style>
+      :root {
+        --bg1: #f8fafc; /* slate-50 */
+        --bg2: #eef2ff; /* indigo-50 */
+        --ink: #0f172a; /* slate-900 */
+        --muted: #334155; /* slate-700 */
+        --accent: #7c3aed; /* violet-600 */
+        --card: rgba(255, 255, 255, 0.7);
+        --glass: rgba(255,255,255,0.35);
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(circle at 10% 10%, var(--bg2), transparent 40%),
+                    radial-gradient(circle at 90% 20%, #ffe4e6, transparent 35%),
+                    radial-gradient(circle at 80% 90%, #e0f2fe, transparent 40%),
+                    linear-gradient(180deg, var(--bg1), #fff 60%);
+        overflow-x: hidden;
+      }
+      .wrap {
+        min-height: 100%;
+        display: grid;
+        place-items: center;
+        padding: 48px 20px;
+      }
+      .card {
+        position: relative;
+        width: min(860px, 100%);
+        padding: clamp(24px, 6vw, 56px);
+        background: var(--card);
+        border-radius: 24px;
+        box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(15,23,42,0.08);
+      }
+      .badge {
+        display: inline-flex;
+        gap: 10px;
+        align-items: center;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: var(--glass);
+        border: 1px solid rgba(124,58,237,0.18);
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 48px);
+        line-height: 1.15;
+        margin: 16px 0 8px;
+      }
+      p.lead {
+        font-size: clamp(16px, 2.6vw, 20px);
+        color: var(--muted);
+        margin: 0 0 22px;
+      }
+      blockquote {
+        margin: 24px 0 12px;
+        padding: 18px 22px;
+        border-left: 4px solid var(--accent);
+        background: rgba(124,58,237,0.06);
+        border-radius: 12px;
+        font-size: clamp(16px, 2.6vw, 20px);
+      }
+      .names {
+        font-weight: 800;
+        letter-spacing: 0.3px;
+      }
+      .signature {
+        margin-top: 28px;
+        font-weight: 700;
+      }
+      .ribbon {
+        position: absolute;
+        inset: -1px;
+        pointer-events: none;
+        border-radius: 24px;
+        background: conic-gradient(from 0deg, transparent 0 30%, rgba(124,58,237,0.18) 30% 35%, transparent 35% 65%, rgba(236,72,153,0.18) 65% 70%, transparent 70% 100%);
+        mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
+        -webkit-mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
+        padding: 1px;
+      }
+      .footer {
+        margin-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: center;
+      }
+      .pill {
+        display: inline-block;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: #111827;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+        transition: transform .15s ease, box-shadow .2s ease, opacity .2s ease;
+        box-shadow: 0 8px 20px rgba(17,24,39,0.25);
+      }
+      .pill:hover { transform: translateY(-1px); }
+
+      /* Floating hearts */
+      .heart {
+        position: fixed;
+        bottom: -40px;
+        font-size: 18px;
+        animation: floatUp linear forwards;
+        user-select: none;
+        pointer-events: none;
+        filter: drop-shadow(0 6px 10px rgba(124,58,237,0.25));
+      }
+      @keyframes floatUp {
+        to { transform: translateY(-120vh) rotate(12deg); opacity: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="ribbon"></div>
+        <span class="badge" aria-label="Congratulations"><span>💍</span> Ian &amp; Sathsara</span>
+        <h1>Thank You & Heartfelt Wishes</h1>
+        <p class="lead">To a beautiful couple stepping into a lifetime of love.</p>
+
+        <blockquote>
+          <p>
+            “Wishing you both great clarity, health, and happiness on your journey together, <span class="names">Ian ayya &amp; Sathsara akka</span>. May this new chapter be filled with love and blessings.”
+          </p>
+          <p class="signature">With warm wishes,<br/>Praveen IP</p>
+        </blockquote>
+
+        <div class="footer">
+          <a class="pill" href="#" id="celebrate">Celebrate</a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Simple celebratory hearts/confetti generator (no external libs)
+      const emojis = ["💜","💖","💝","💗","💞","💓","💟","✨","🎉"];
+      function launchHearts(count = 60, duration = 5000) {
+        const now = Date.now();
+        for (let i = 0; i < count; i++) {
+          const e = document.createElement('div');
+          e.className = 'heart';
+          e.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+          e.style.left = Math.random() * 100 + 'vw';
+          e.style.animationDuration = 2 + Math.random() * 3 + 's';
+          e.style.opacity = (0.7 + Math.random()*0.3).toString();
+          e.style.transform = `translateY(0) scale(${0.9 + Math.random()*0.8})`;
+          document.body.appendChild(e);
+          setTimeout(() => e.remove(), duration + Math.random()*1500);
+        }
+      }
+
+      document.getElementById('celebrate').addEventListener('click', (ev) => {
+        ev.preventDefault();
+        launchHearts();
+      });
+
+      // Auto celebrate on first load
+      window.addEventListener('load', () => launchHearts(80));
+    </script>
+  </body>
 </html>
+
